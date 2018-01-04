@@ -51,8 +51,10 @@ available commands:
 
 % uptime
 0d 00h 20m 59s
+
 % cat startup.lua
 dofile("wifi/main.lua")
+
 % cat wifi/main.lua
 conf = dofile("wifi/wifi.conf")
 
